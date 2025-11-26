@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConfigurationStore.AppHost/ConfigurationStore.AppHost.csproj" />
+  <Project Path="ConfigurationStore.ServiceDefaults/ConfigurationStore.ServiceDefaults.csproj" />
+  <Project Path="ServiceA/ServiceA.csproj" />
+</Solution>

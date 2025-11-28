@@ -2,6 +2,8 @@
 
 `.NET Aspire` + `DAPR` - Configuration Store
 
+## For a written article, refer: [Configurations](https://netrecipes.github.io/courses/dapr-aspire/configurations/)
+
 - [x] `Redis`
 
 ```yaml
